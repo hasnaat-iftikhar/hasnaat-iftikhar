@@ -35,7 +35,7 @@ Lahore, Pakistan (UTC+5)
 **Software Engineer at Webling**, a B2B SaaS company in Denmark. I work directly with the CTO on system design and product decisions.
 
 - I own the frontend architecture end to end for App Builder, a browser-based tool for designing and deploying apps without code.
-- I build its core AI pipeline, which turns plain language into a working app.
+- I'm building its core AI pipeline, which will turn plain language into a working app.
 - I built the desktop shell around it: a window manager, a taskbar, and small apps that load only when you open them.
 
 ## Also building
