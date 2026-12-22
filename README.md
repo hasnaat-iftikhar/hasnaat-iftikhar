@@ -1,141 +1,58 @@
-<h1 align="center">Hi, I'm Hasnaat Iftikhar</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Full-Stack Product Engineer · Frontend Lead · SaaS Builder</strong>
-</p>
+# Hi, I'm Hasnaat Iftikhar
 
-<p align="center">
-  <a href="https://hasnaat.work">
-    <img src="https://img.shields.io/badge/Portfolio-hasnaat.work-black?style=flat-square" />
-  </a>
-  <a href="https://onvyo.com">
-    <img src="https://img.shields.io/badge/Product-Onvyo-purple?style=flat-square" />
-  </a>
-  <a href="mailto:hasnaatfreelancing@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=flat-square" />
-  </a>
-</p>
+**Software engineer. I build SaaS products and AI features with React, TypeScript and Node.js.**
 
----
+Lahore, Pakistan (UTC+5)
 
-## About Me
+[![Portfolio](https://img.shields.io/badge/Portfolio-hasnaat.work-282a30?style=flat-square)](https://hasnaat.work)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hasnaat--iftikhar-3d63c9?style=flat-square)](https://www.linkedin.com/in/hasnaat-iftikhar)
+[![Email](https://img.shields.io/badge/Email-Hire_me-30a46c?style=flat-square)](mailto:hasnaatfreelancing@gmail.com)
 
-I’m a **Full-Stack Product Engineer** focused on building modern web applications with **scalable architecture and clean engineering patterns**.
+</div>
 
-I design frontend systems, integrate backend services, and structure applications so they remain **maintainable as they grow**.  
-My approach blends **TypeScript, modern frameworks, and strong product thinking** to deliver reliable, future-ready solutions from concept to deployment.
+## Latest project: Agent Office
 
-I wrote my first line of code at **14** and landed my first frontend role during my **first semester of university**. Since then, I’ve worked with startups, product teams, and senior engineers on real production systems.
+**[Agent Office](https://github.com/hasnaat-iftikhar/agent-office)** is a free, open-source desktop app that shows your Claude Code agents and subagents at work, in a tiny pixel office.
 
----
+[![A tour of Agent Office: projects, a team of agents, a to-do list, and an agent asking for permission](https://raw.githubusercontent.com/hasnaat-iftikhar/agent-office/main/docs/images/demo.gif)](https://github.com/hasnaat-iftikhar/agent-office)
 
-## Current Role
+- Every project is an office, and every agent gets a desk, even subagents started by other subagents.
+- An agent that needs your permission raises a hand, and one click takes you to it.
+- It runs on your computer only. Prompts, commands and code are thrown away.
 
-### Frontend Lead — Webling (Denmark-based SaaS)
+Built with TypeScript, PixiJS, Rust and Tauri, using Claude Code. **[Download it for macOS or Windows](https://github.com/hasnaat-iftikhar/agent-office/releases/latest)**
 
-At Webling, I lead **end-to-end frontend development** for an **AI-powered operating system** used in production.
+## What I do now
 
-**Key responsibilities and impact:**
+**Software Engineer at Webling**, a B2B SaaS company in Denmark.
 
-- Designed and maintained scalable frontend architecture using **Nx monorepo**
-- Implemented **Domain-Driven Design** and **Hexagonal architecture**
-- Improved performance using **lazy loading** and **React Suspense**
-- Built reusable component systems with **React, TypeScript, Tailwind, shadcn/ui**
-- Implemented clean state management using **Context API**
-- Added skeleton loading and UX-focused performance improvements
-- Established clear documentation standards for long-term maintainability
+I work directly with the CTO on a desktop-style "OS" that runs in the browser, with apps inside it.
 
----
+- I own the frontend architecture end to end: an Nx monorepo with React, TypeScript, Tailwind and shadcn/ui.
+- I build the core AI pipeline.
+- I work with design on research for new features.
 
-## Product Building
+## Also building
 
-### Onvyo — AI-Powered Backend Builder
+**[Onvyo](https://onvyo.com)** is an AI backend builder. You describe what you need, and it generates the database, APIs and sign-in.
 
-Onvyo is an AI-powered backend builder that automates backend development for developers and startups.
+## What I work with
 
-Instead of manually setting up databases, APIs, and authentication, Onvyo generates **complete backend architecture** from simple inputs — helping teams prototype and ship faster.
+| Area | Tools |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, Tailwind CSS, shadcn/ui |
+| Backend | Node.js, Express, tRPC, PostgreSQL, Prisma, MongoDB |
+| AI and automation | Claude and OpenAI APIs, n8n, Trigger.dev, Composio |
+| Architecture | Nx monorepos, domain-driven design, hexagonal and feature-based architecture |
 
-Website: https://onvyo.com
+## Hire me
 
----
+I take on freelance projects, and I'm **Top Rated Plus on Upwork with 100% Job Success**. I can help you with:
 
-## Core Expertise
+- a SaaS product or MVP, from the first screen to production
+- a frontend that has become slow or hard to change
+- AI features inside a product you already have
 
-| Area | Description |
-|-----|------------|
-| Full-Stack Engineering | Production-ready frontend and backend systems |
-| Frontend Architecture | React, Next.js, Nx, scalable component systems |
-| Backend Development | Node.js, PostgreSQL, Prisma, REST & tRPC |
-| AI Feature Engineering | Natural language commands, search, automation |
-| System Design | Monorepos, domain boundaries, event-driven thinking |
-| UI Engineering | Performance-focused, clean, reusable UI systems |
-
----
-
-## Architecture & Patterns
-
-I regularly work with and apply:
-
-- Monorepo architecture  
-- Domain-Driven Design (DDD)  
-- Hexagonal (Ports & Adapters) architecture  
-- Event-driven design  
-- Feature-based folder structures  
-
-**Frontend structure I follow:**
-
-```
-
-Component → Hook → Utility
-
-```
-
-This ensures:
-- Reusability  
-- Clear separation of concerns  
-- Long-term scalability  
-
----
-
-## Tech Stack
-
-| Category | Stack |
-|--------|------|
-| Languages | TypeScript, JavaScript, SQL |
-| Frontend | React, Next.js, Tailwind CSS |
-| Backend | Node.js, Express, Prisma |
-| Databases | PostgreSQL, MongoDB, Redis, Supabase |
-| Testing | Jest, Cypress |
-| APIs | REST, GraphQL, tRPC, OpenAI |
-| DevOps | Docker, GitHub Actions |
-| Tools | Git, Postman, Figma |
-
----
-
-## Writing & Knowledge Sharing
-
-I regularly study **system design and backend patterns** and share practical learnings with the community.
-
-Recent work includes writing about:
-- Centralized keyboard shortcut systems in React
-- Performance and UX challenges in complex UIs
-- Scalable frontend architecture patterns
-
----
-
-## Let’s Connect
-
-If you’re building a product that values **performance, scalability, and clean engineering**, I’d be glad to collaborate.
-
-| Contact | |
-|-------|--|
-| Email | hasnaatfreelancing@gmail.com |
-| Portfolio | https://hasnaat.work |
-| Product | https://onvyo.com |
-| LinkedIn | /in/hasnaat-iftikhar |
-
----
-
-<p align="center">
-  <strong>Focused on building systems that last.</strong>
-</p>
+Email **[hasnaatfreelancing@gmail.com](mailto:hasnaatfreelancing@gmail.com)** or message me on [LinkedIn](https://www.linkedin.com/in/hasnaat-iftikhar). Tell me what you're building and when you need it.
