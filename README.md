@@ -18,12 +18,6 @@ Lahore, Pakistan (UTC+5)
 
 **Agent Office** is a free, open-source desktop app that shows your Claude Code agents and subagents at work, in a tiny pixel office. I designed it and built it with Claude Code, using TypeScript, PixiJS, Rust and Tauri.
 
-![A tour of Agent Office: projects, a team of agents, a to-do list, and an agent asking for permission](images/demo.gif)
-
-| Every agent has a real to-do list | An agent that needs you raises a hand |
-| --- | --- |
-| ![An agent's to-do list](images/todo.png) | ![An agent asking for permission](images/needs-you.png) |
-
 - Every project is an office, and every agent gets a desk, even subagents started by other subagents.
 - One click takes you to the agent that is waiting for you.
 - It runs on your computer only. Prompts, commands and code are thrown away.
@@ -40,7 +34,6 @@ Lahore, Pakistan (UTC+5)
 
 ## Also building
 
-- **[Onvyo](https://onvyo.com)**: an AI tool that generates backend code from a description of your project. In development.
 - **Pixelizee**: my small product studio, where I mentor two junior engineers and review their code.
 - **[AI engineering roadmap](https://github.com/hasnaat-iftikhar/ai-engineering-roadmap)**: my open notes on LLMs, RAG and agents, in simple English.
 
