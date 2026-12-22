@@ -14,15 +14,15 @@ Lahore, Pakistan (UTC+5)
 
 ## Latest project: Agent Office
 
-![Agent Office: Claude Code agents at their desks in a pixel office](images/banner.png)
+[![Agent Office: Claude Code agents at their desks in a pixel office](images/banner.png)](https://github.com/hasnaat-iftikhar/agent-office)
 
-**Agent Office** is a free, open-source desktop app that shows your Claude Code agents and subagents at work, in a tiny pixel office. I designed it and built it with Claude Code, using TypeScript, PixiJS, Rust and Tauri.
+**[Agent Office](https://github.com/hasnaat-iftikhar/agent-office)** is a free, open-source desktop app that shows your Claude Code agents and subagents at work, in a tiny pixel office. I designed it and built it with Claude Code, using TypeScript, PixiJS, Rust and Tauri.
 
 - Every project is an office, and every agent gets a desk, even subagents started by other subagents.
 - One click takes you to the agent that is waiting for you.
 - It runs on your computer only. Prompts, commands and code are thrown away.
 
-**The first release for macOS and Windows is coming soon.**
+**[Download it for macOS or Windows](https://github.com/hasnaat-iftikhar/agent-office/releases/latest)** or [see the code](https://github.com/hasnaat-iftikhar/agent-office).
 
 ## What I do now
 
